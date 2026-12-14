@@ -1,0 +1,77 @@
+[
+  {
+    "scenario_id": "R-001",
+    "nom": "Rançongiciel sur le SI de production",
+    "frequence_annuelle": {
+      "min": 0.1,
+      "probable": 0.5,
+      "max": 2
+    },
+    "perte_par_incident_mad": {
+      "min": 200000,
+      "probable": 1500000,
+      "max": 8000000
+    },
+    "mesure": {
+      "nom": "Sauvegardes hors ligne",
+      "reduction_frequence": 0.0,
+      "reduction_impact": 0.6
+    },
+    "iterations": 10000,
+    "seuils_mad": [
+      1000000,
+      5000000
+    ],
+    "seed": 42
+  },
+  {
+    "scenario_id": "R-002",
+    "nom": "Indisponibilité du fournisseur cloud",
+    "frequence_annuelle": {
+      "min": 0.2,
+      "probable": 1,
+      "max": 3
+    },
+    "perte_par_incident_mad": {
+      "min": 50000,
+      "probable": 350000,
+      "max": 1800000
+    },
+    "mesure": {
+      "nom": "Architecture multi-zone",
+      "reduction_frequence": 0.35,
+      "reduction_impact": 0.25
+    },
+    "iterations": 10000,
+    "seuils_mad": [
+      1000000,
+      5000000
+    ],
+    "seed": 43
+  },
+  {
+    "scenario_id": "R-003",
+    "nom": "Exfiltration de données clients",
+    "frequence_annuelle": {
+      "min": 0.05,
+      "probable": 0.25,
+      "max": 1
+    },
+    "perte_par_incident_mad": {
+      "min": 300000,
+      "probable": 2200000,
+      "max": 12000000
+    },
+    "mesure": {
+      "nom": "Chiffrement et DLP",
+      "reduction_frequence": 0.2,
+      "reduction_impact": 0.45
+    },
+    "iterations": 10000,
+    "seuils_mad": [
+      1000000,
+      5000000
+    ],
+    "seed": 44
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "scenario_id": "R-001",
+  "nom": "Rançongiciel sur le SI de production",
+  "frequence_annuelle": {
+    "min": 0.1,
+    "probable": 0.5,
+    "max": 2
+  },
+  "perte_par_incident_mad": {
+    "min": 200000,
+    "probable": 1500000,
+    "max": 8000000
+  },
+  "mesure": {
+    "nom": "Sauvegardes hors ligne",
+    "reduction_frequence": 0.0,
+    "reduction_impact": 0.6
+  },
+  "iterations": 10000,
+  "seuils_mad": [
+    1000000,
+    5000000
+  ],
+  "seed": 42
+}
